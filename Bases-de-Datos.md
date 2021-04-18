@@ -1,3 +1,16 @@
+# BASES DE DATOS
+### Características
+### Bases de datos personalizadas
+Cuenta con mas de 15 motores de bases de datos que se adaptan de acuerdo al caso de uso hay de varios tipos como: Relacional, Clave -valor, en memoria, documento, columna ancha, gráfico series temporales, contabilidad. En la tabla se enlistan los tipos y los productos que ofrece Amazon Web Services.
+### Rendimiento a gran Escala
+Tomando en cuenta que sin importar el tipo de negocio de un cliente, intuye el crecimiento del mismo, por tanto le ofrece que pueda escalar fácilmente acorde como vaya creciendo.
+### Segura y altamente disponible
+Las bases de datos están preparadas para trabajar incluso con un alcance empresarial y por supuesto con varios niveles de seguridad.
+### Completamente Administradas
+Al contratar un servicio de base de datos en AWS, no se debe preocupar la falta de conocimiento en la administración de la misma, ya que AWS otorga los servicios de administración lo mas común en las copias de seguridad, además de monitoreo continuo en caso de que se necesite la recuperación de información y escalado automático.  
+  
+Tipos de productos que ofrece para el servicio de base de datos.  
+Se enlistaran los mas comunes de acuerdo a la base de datos.
 
 | Base de datos(Tipos)   | Descripción |Producto de AWS|
 |-------------|--------|--------|
