@@ -1,4 +1,15 @@
-Welcome to the talle02-Shomira wiki!  
-Tema : tipos, características y productos de servicios en la nube que ofrecen las siguientes empresas: Amazon - https://aws.amazon.com/es/ y Google - https://cloud.google.com/
+<div align="center">
+  <img width="170" height="220" src="https://github.com/PlataformasWeb-P-AA2021/talle02-Shomira/blob/main/img/Logo2Utpl.png">
 
-Importante agregar bibliografía
+# Universidad Técnica Particular de Loja
+
+
+## INGENIERÍA EN CIENCIAS DE LA COMPUTACIÓN
+## Plataformas Web
+### Estudiante:  
+**Shomira Rosales**  
+### Docente:  
+**Ing.Rene Elizalde Solano**  
+### Ciclo:  
+**6to**  
+### Abril 2021 - Agosto 2021
