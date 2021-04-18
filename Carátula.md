@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="180" height="220" src="https://github.com/PlataformasWeb-P-AA2021/talle02-Shomira/blob/main/Logo2Utpl.png">
+  <img width="180" height="220" src="https://github.com/PlataformasWeb-P-AA2021/talle02-Shomira/blob/main/img/Logo2Utpl.png">
 
 # Universidad Técnica Particular de Loja
 
